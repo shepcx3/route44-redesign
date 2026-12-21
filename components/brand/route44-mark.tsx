@@ -7,7 +7,24 @@ interface MarkProps {
   title?: string
 }
 
-/** The Route 44 shield in `currentColor`. */
+const SYMBOL_ID = 'r44-shield'
+
+/**
+ * The shield's path data (5.5 KB) once per page, in the root layout. Every
+ * Route44Shield references it, so the header, menu, intro and footer marks
+ * don't each repeat it in the HTML and client bundles.
+ */
+export function ShieldSymbol() {
+  return (
+    <svg aria-hidden="true" focusable="false" width="0" height="0" className="absolute overflow-hidden">
+      <symbol id={SYMBOL_ID} viewBox={SHIELD_VIEWBOX}>
+        <path fill="currentColor" fillRule="evenodd" d={SHIELD_PATH} />
+      </symbol>
+    </svg>
+  )
+}
+
+/** The Route 44 shield in `currentColor`. Needs <ShieldSymbol /> on the page (root layout). */
 export function Route44Shield({ className, title }: MarkProps) {
   return (
     <svg
@@ -18,7 +35,7 @@ export function Route44Shield({ className, title }: MarkProps) {
       aria-label={title}
       focusable="false"
     >
-      <path fill="currentColor" fillRule="evenodd" d={SHIELD_PATH} />
+      <use href={`#${SYMBOL_ID}`} />
     </svg>
   )
 }

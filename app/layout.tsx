@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 
 import './globals.css'
 
+import { ShieldSymbol } from '@/components/brand/route44-mark'
 import { SiteFooter } from '@/components/layout/site-footer'
 import { SiteHeader } from '@/components/layout/site-header'
 import { Cursor } from '@/components/motion/cursor'
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
           Skip to content
         </a>
         <JsonLd data={schemaGraph([organizationSchema(), websiteSchema()])} />
+        <ShieldSymbol />
         <SiteHeader />
         <main id="main" tabIndex={-1} className="outline-none">
           {children}
