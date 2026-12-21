@@ -41,6 +41,7 @@ export function PageIntro({
   return (
     <section
       data-theme={theme}
+      data-reveal-load=""
       aria-labelledby="page-title"
       className={cn(
         'relative pt-[clamp(8rem,15vw,12rem)] pb-[clamp(3rem,6vw,5rem)]',

@@ -35,6 +35,7 @@ export function ServiceHero({
   return (
     <section
       data-theme="dark"
+      data-reveal-load=""
       aria-labelledby="page-title"
       className="blueprint relative overflow-hidden bg-carbon pt-[clamp(8rem,15vw,12rem)] pb-[clamp(3rem,6vw,5rem)] text-paper"
     >

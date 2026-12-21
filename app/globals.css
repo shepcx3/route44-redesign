@@ -317,6 +317,73 @@
   }
 }
 
+/* Intros ([data-reveal-load]: page intros and heroes, always the first
+   screen) play their reveal with CSS alone, from the first paint. They never
+   wait for hydration and the observer, so the headline and lede (often the
+   Largest Contentful Paint) show up as soon as the HTML and CSS arrive. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-reveal-load] [data-reveal] {
+    opacity: 1;
+    transform: none;
+    clip-path: inset(0 0 0 0);
+    transition: none;
+    animation: r44-load-up 1s var(--ease-out-expo) calc(0.2s + var(--i, 0) * 70ms) both;
+  }
+  html.js [data-reveal-load] [data-reveal='fade'] {
+    animation-name: r44-load-fade;
+  }
+  html.js [data-reveal-load] [data-reveal='lines'] {
+    animation: none;
+  }
+  html.js [data-reveal-load] [data-reveal='lines'] .line > span {
+    transform: none;
+    transition: none;
+    animation: r44-load-line 1.1s var(--ease-out-expo) calc(0.04s + var(--i, 0) * 70ms + var(--li, 0) * 90ms) both;
+  }
+  html.js [data-reveal-load] [data-reveal='image'] {
+    animation: r44-load-curtain 1.2s var(--ease-in-out-quart) 0.1s both;
+  }
+  html.js [data-reveal-load] [data-reveal='image'] > * {
+    transform: none;
+    transition: none;
+    animation: r44-load-settle 1.6s var(--ease-out-expo) 0.1s both;
+  }
+  html.js [data-reveal-load] [data-reveal='draw'] {
+    animation: r44-load-draw 1.2s var(--ease-in-out-quart) 0.2s both;
+  }
+}
+@keyframes r44-load-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 1.5rem, 0);
+  }
+}
+@keyframes r44-load-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes r44-load-line {
+  from {
+    transform: translate3d(0, 105%, 0);
+  }
+}
+@keyframes r44-load-curtain {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+}
+@keyframes r44-load-settle {
+  from {
+    transform: scale(1.18);
+  }
+}
+@keyframes r44-load-draw {
+  from {
+    transform: scaleX(0);
+  }
+}
+
 .line {
   display: block;
   overflow: hidden;

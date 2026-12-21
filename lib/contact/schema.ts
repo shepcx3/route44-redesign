@@ -11,6 +11,11 @@
  */
 import { z } from 'zod'
 
+// No JIT: zod otherwise probes `new Function()` once, and although the
+// probe is caught, the site's Content-Security-Policy (no 'unsafe-eval')
+// still reports it as a violation in the browser. Validation is unchanged.
+z.config({ jitless: true })
+
 /* -------------------------------------------------------------------------- */
 /* Options                                                                    */
 /* -------------------------------------------------------------------------- */

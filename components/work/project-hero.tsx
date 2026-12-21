@@ -51,6 +51,7 @@ export function ProjectHero({
   return (
     <section
       data-theme="dark"
+      data-reveal-load=""
       aria-labelledby="project-title"
       className="relative flex flex-col bg-carbon pt-[var(--header-h)] text-paper"
     >

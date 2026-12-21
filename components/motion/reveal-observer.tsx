@@ -37,6 +37,8 @@ export function RevealObserver() {
 
     const scan = () => {
       document.querySelectorAll('[data-reveal]:not([data-inview])').forEach((el) => {
+        // Intros play on load with CSS alone (see [data-reveal-load] in globals.css).
+        if (el.closest('[data-reveal-load]')) return
         const target = proxyFor(el)
         let group = watched.get(target)
         if (!group) {
