@@ -2,6 +2,8 @@
 
 import { useEffect, useRef } from 'react'
 
+import { allowsRichMotion } from '@/lib/device'
+
 /**
  * Contextual cursor for fine pointers. Invisible by default (the native cursor
  * stays in charge); over elements with [data-cursor="Label"] it grows into a
@@ -15,10 +17,7 @@ export function Cursor() {
     const el = ref.current
     const label = labelRef.current
     if (!el || !label) return
-    const ok =
-      window.matchMedia('(pointer: fine) and (hover: hover)').matches &&
-      !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!ok) return
+    if (!window.matchMedia('(hover: hover)').matches || !allowsRichMotion()) return
 
     document.documentElement.classList.add('has-cursor')
     let x = -100

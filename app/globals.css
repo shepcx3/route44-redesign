@@ -1178,3 +1178,14 @@ html:not(.js) .r44-intro {
   outline: 2px solid var(--color-signal);
   outline-offset: -2px;
 }
+
+/* Lite devices (Save-Data, ≤ 2 GB memory or ≤ 2 cores; set in app/layout.tsx):
+   no scroll-linked parallax or grain overlay. */
+html.lite .r44-parallax > img {
+  animation: none;
+  scale: 1;
+  translate: none;
+}
+html.lite .grain::after {
+  display: none;
+}

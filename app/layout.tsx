@@ -40,9 +40,12 @@ export const viewport: Viewport = {
  * Runs before first paint:
  * - `js`: enables reveal styles (content stays visible without JS);
  * - `intro-play` / `intro-seen`: the intro plays once per session and only
- *   when the session starts on the homepage.
+ *   when the session starts on the homepage;
+ * - `lite`: Save-Data is on, or the device reports ≤ 2 GB of memory or ≤ 2 CPU
+ *   cores. Smooth scrolling, the custom cursor, magnetic buttons, parallax and
+ *   the pinned horizontal sequence then stay off (see lib/device.ts).
  */
-const bootScript = `(function(){var d=document.documentElement,c=d.classList;c.add('js');try{var k='r44-intro',s=window.sessionStorage;if(s.getItem(k)||location.pathname!=='/'){c.add('intro-seen')}else{c.add('intro-play');setTimeout(function(){c.add('intro-seen')},1300);setTimeout(function(){c.remove('intro-play')},2900)}s.setItem(k,'1')}catch(e){c.add('intro-seen')}})();`
+const bootScript = `(function(){var d=document.documentElement,c=d.classList,n=navigator;c.add('js');try{var x=n.connection;if((x&&x.saveData)||(n.deviceMemory&&n.deviceMemory<=2)||(n.hardwareConcurrency&&n.hardwareConcurrency<=2)){c.add('lite')}}catch(e){}try{var k='r44-intro',s=window.sessionStorage;if(s.getItem(k)||location.pathname!=='/'){c.add('intro-seen')}else{c.add('intro-play');setTimeout(function(){c.add('intro-seen')},1300);setTimeout(function(){c.remove('intro-play')},2900)}s.setItem(k,'1')}catch(e){c.add('intro-seen')}})();`
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (

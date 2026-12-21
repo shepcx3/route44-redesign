@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 import { cn } from '@/lib/cn'
+import { allowsRichMotion } from '@/lib/device'
 
 /**
  * Pulls its child gently toward the pointer on fine-pointer devices.
@@ -21,10 +22,7 @@ export function Magnetic({
   useEffect(() => {
     const el = ref.current
     if (!el) return
-    const ok =
-      window.matchMedia('(pointer: fine)').matches &&
-      !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!ok) return
+    if (!allowsRichMotion()) return
 
     let raf = 0
     let tx = 0

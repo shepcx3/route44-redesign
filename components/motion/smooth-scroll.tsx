@@ -4,6 +4,8 @@ import Lenis from 'lenis'
 import { usePathname } from 'next/navigation'
 import { useEffect, useSyncExternalStore } from 'react'
 
+import { allowsRichMotion } from '@/lib/device'
+
 /* Module-level store so any client component can reach the instance. */
 let instance: Lenis | null = null
 const listeners = new Set<() => void>()
@@ -29,17 +31,15 @@ export function getLenis(): Lenis | null {
 }
 
 /**
- * Smooth wheel scrolling for fine-pointer devices only. Touch keeps native
- * scrolling; reduced-motion users get 1:1 scrolling. Nothing is hijacked —
+ * Smooth wheel scrolling for capable fine-pointer devices only. Touch and
+ * lite devices keep native scrolling; reduced-motion users get 1:1 scrolling. Nothing is hijacked —
  * keyboard, anchors, history and find-in-page all behave natively.
  */
 export function SmoothScroll() {
   const pathname = usePathname()
 
   useEffect(() => {
-    const finePointer = window.matchMedia('(pointer: fine)').matches
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!finePointer || reduced) return
+    if (!allowsRichMotion()) return
 
     instance = new Lenis({
       lerp: 0.11,
