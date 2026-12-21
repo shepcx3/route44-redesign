@@ -1,0 +1,1221 @@
+{
+ "_about": "Provenance of every image in /assets: the original file on route44.ca (Webflow CDN, crawled December 2026) and the route44.ca pages that published it. See docs/APPROVALS.md.",
+ "assets": [
+  {
+   "asset": "assets/brand/anthony-signature.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cd0c298ec96b061ca5f242_anthonySig.png",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/brand/route44-shield-white.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/610bffc07747fd7d3c464dba_route44Logo-white.png",
+   "publishedOn": [
+    "contact",
+    "design",
+    "facilities",
+    "home",
+    "logistics",
+    "our-team",
+    "print-production",
+    "retail",
+    "vehicles",
+    "vehicles__shipping-container",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/clients/adidas.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69d7cd7aacc3466fbf9137b8_adidas.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/appleton-estate.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69d7d0d0d14130481e5ad25e_appleton.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/audi.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69d7cd7a622cfb318ed781f8_audi.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/bacardi.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128db52f9d762573a3e3_bacardiBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/coca-cola.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128df7819a088c8b6e28_cocaBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/corona.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d3b4c2b2ccf764126_coronoBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/cottage-springs.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d6c386384ccdba6db_cottageBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/kraft-heinz.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d3467aebb940cfab4_kraftBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/land-rover.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d9b3e4713b6ffae2c_landRoverBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/mccain.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d7e8115f400123ee9_mccainBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/michelob-ultra.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128e8b718cd0150dc37c_michelobBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/rbc.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128dff37e3f373f63483_rbcBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/rogers.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128df21faa65268b62b2_rogersBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/samsung.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d7026c7122987e332_samsungBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/sephora.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69d7cd7ec795a708295d9ff5_sephora.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/siriusxm.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d40ee178fc52dffe9_siriusBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/skip.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128d627249d559323b4d_skipBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/stella-artois.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd128dc8980896506e6d39_stellaBW.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/td.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69dd053c9928a4e67376a7a4_td.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/clients/volvo.png",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69d7cd8071c939d9bb8dea12_volvo.png",
+   "publishedOn": [
+    "home"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1928-chrysler-model-52.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/6452dfc804ad7cb7a96a0b72_chrysler52.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1939-ford-custom.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d840facfa3b0123e2cecfc_1939-fordCustom-003.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1941-6x6-utility-truck.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d845e721e13d9342620745_1941-6x6Truck-002.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1951-ford-f100.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84c50cfe0a7404cc06994_1951-fordf100-003.png",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1968-karmann-ghia.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84b4cb0888744c9d71b4a_1968-karmanGhia-003.png",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1969-volkswagen-bus.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84f83514f4879cdb21e46_1969-vwBus-004.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1970-citroen-milk-truck.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d852917d97d0169d306ab0_1970-citroen-001.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1971-fiat-500.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84ee2d4b5bacc88e00ec2_1971-fiat500-003.png",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1971-gmc-1500.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d85338ad023c7066948b94_1971-gmc1500-004.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/1978-corvette-stingray.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84e3ecfa3b060f62ded9a_1978-corvetteStringray-001.png",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/2010-horsebox-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d854897d97d06ef3309105_horseBoxTrailer-003.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/2019-ford-sprinter.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84ff8272204d3c2b2e2f4_2019-fordSprinterCamper-001.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/2022-porsche-gt4.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d9290393beaf8b84f1c882_2022-caymanGT4-002.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/2023-dodge-challenger-hellcat.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/647cb07ed3cfe3869a2a6b55_image0.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/20ft-container-viewing-deck.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/684ae4361e5ca8a31e5a5622_IMG_0269.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/20ft-shipping-container.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92dfc80506f2243aee2d5_20ftShipContainerOpen-004.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/22ft-event-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92bdedf80d8f8bf357058_22ftEventTrailer-003.png",
+   "publishedOn": [
+    "design",
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/arch-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69726e19fbfe9f712858ff59_unnamed-5.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/big-rig.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69726eac735dbb1af4f63a4a_Screenshot 2026-01-13 at 4.11.28 PM.png",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/billboard-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69cad445bfaa4f7e3314d2d0_1ee01087-5b1b-4f8a-a197-18af7ed8e358 (2).JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/box-bikes.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92d77b58cc6151344e923_boxBikes-003.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/event-cubes-best-buy.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92ca62639343d638884f1_eventCubes-002.png",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/rentals/event-cubes-sephora.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67df42d32703ca19114_7.png",
+   "publishedOn": [
+    "home",
+    "vehicles",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/rentals/event-cubes.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92ca5b33eb285ae060eee_eventCubes-004.png",
+   "publishedOn": []
+  },
+  {
+   "asset": "assets/rentals/expandable-event-space.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/697270125284a56622d46619_unnamed-8.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/metal-bars.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69727bc1c851f6c08903df80_IMG_6381.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/new-shape-service-container.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69727b7eecbbb144d4ac9511_unnamed.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/piaggio-ape.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92a4e8f60da070b0a0d2c_piaggioApe-006.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/plexi-bars.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69fb880b6b61f2dbcffa434f_WhatsApp Image 2026-04-28 at 10.27.56.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/pop-a-shot.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69fb880cdc355e2f86565b78_IMG_1440.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/sampling-cart.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/697254004b592be5fa8a1ced_IMG_6968.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/serving-containers.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/697271b9690e7c04230fdfb8_unnamed-7.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/tap-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/697271e84ba4ee4f533a7043_PHOTO-2025-08-14-20-19-56.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/wall-rentals.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69cad53eba8718156bc75a8c_IMG_2392.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/rentals/workhorse.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69727243270bbcb04d60ca2f_IMG_1208.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/studio/brick-building.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d95538c1ae2d7dfc686f9e_facilities-006.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/bud-light-container-load.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f74eacca837e6c5e61_logistics-006.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/building-exterior-bw.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63dab3133a817d02f9d949e1_facilities-010.jpg",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/cad-render-dimensions.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d96fe46fd96575774df4d9_design-001.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/studio/citroen-on-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d951bc235f04ce338a4ed3_logistics-015.JPG",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/container-tilt-deck.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f7384f9c48b03d3109_logistics-009.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/crane-lift.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f6173ed08139fb407b_logistics-008.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/deck-delivery.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f7fa2b0d9cf1ba95b5_logistics-005.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/designer-at-desk.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d96fe5e923afe75906c5f8_design-002.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/studio/fleet-at-hq.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d951bc82c208bc189eebce_logistics-012.JPG",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/forklift-container.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f682c20818c39ee1e0_logistics-010.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/hq-exterior-snow.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d9553a4bb468baa1e84f47_facilities-005.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/laser-cutter.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63dab313abd08a01f157f331_facilities-012.jpg",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/neon-props-bw.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d955389d8229ed4747d5a4_facilities-002.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/night-trailer-ferris.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f6c66650fffa0fa898_logistics-002.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/route44-west.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/66c8a87e72e5ced970051a75_route44west.jpg",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/scissor-lift-install.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d951bc4bb468b5aee8205f_logistics-017.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/shop-floor.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d9553a3394a4bdfbda0925_facilities-008.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/shop-vintage-truck-bw.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d95539d6742bbe03981890_facilities-003.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/silo-prop.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d9553913c86666c41e6d1a_facilities-001.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/studio-desks-bw.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d9553837ddca58a4cdb767_facilities-004.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/tour-fog-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d951beef1ca3de45f9056d_logistics-013.JPG",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/tour-fog-truck.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d951bdb1729bd6f59fa48c_logistics-014.JPG",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/tour-rockies.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d951bcc1ae2d2bab681f2f_logistics-016.JPG",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/trailer-red-earth.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f5fa2b0d5c04ba95b4_logistics-003.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/trailer-turf-setup.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f99dfd83a10480edd1_logistics-007.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/truck-in-shop.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d950f77e9c45343472d27c_logistics-001.jpeg",
+   "publishedOn": [
+    "logistics"
+   ]
+  },
+  {
+   "asset": "assets/studio/uv-flatbed-printer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d955399a77858e9bd1ffec_facilities-007.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/warehouse-bw.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63dab3177282a6989f107e3e_facilities-011.jpg",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/studio/yard-snow-trailer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63dab3139fcb6bdb2cce3fd4_facilities-009.JPG",
+   "publishedOn": [
+    "facilities"
+   ]
+  },
+  {
+   "asset": "assets/team/anthony-seydel-founder.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cd01552113ed43f6946123_anthony.jpeg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/anthony-seydel.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667de2614ee2ce4535959_anthonySeydel-02.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/ben-smith.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667d986a3cfc009514b7a_benSmith.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/dakota-smith.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667dc86a3cf02c3514cc0_dakotaSmith.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/david-smulowitz.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/66da47ff05e97230c9900267_David-Route44-Headshot.jpg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/emily-hellewell-clews.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/688002ed881eba384f924cf8_emilyHC.jpg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/eric-cofer.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/6887e579a0ffbe87d8ab2d09_ericCoffer.jpg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/eric-jay.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/686ebfa191b9084be3dee32e_ericJay.jpg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/jareen-evicner.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667daa6a8176425c70a50_jareenmarie.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/jinglo-bertil.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667dca6a817f27bc70a61_jingloNg.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/justin-vickers.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667dc87e4dd3359d8744e_justinVickers-02.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/kait-church.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f91c5f06c414acaa89f9bf_kaitlynChurch.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/kellan-jay.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667dc5a4b831eed1c78fe_kellanJay.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/kevin-mondoux.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667db903079545e035885_kevinMondoux.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/lisa-krula.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667de2614ee0abc53595a_lisaKrula.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/nick-krula.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/686ebfb6261a04521a2ee629_nick.jpeg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/pawel-kloczko.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667da38590be1cb661f4d_pawelKloczko.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/ryan-lawrence.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667dc6ed84a311b05aaaa_ryanLawrence.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/team/vince-marcello.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63f667dc924ad88c5702a470_vinceMarcello.JPG",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/work/acqua-panna/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84ee2d4b5bacc88e00ec2_1971-fiat500-003.png",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/adidas/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa803da50d55cac44348f_34.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/aperol/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d84f83514f4879cdb21e46_1969-vwBus-004.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/aperol/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d96fe43817b72fdc1e64b7_design-005.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/aperol/03.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60d3aeac7de780480b28004d_design-aperolLeft.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/aperol/04.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cd18862b4ab98a8a43902c_ig5.png",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/work/appleton-estate/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cb6cf7a1931504d7ea5363_appletonEstate-2.jpeg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/audi/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa8043169839980a043d8_25.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/babe-wine/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d94bd3536dd773f68c5879_printProduction-030.JPG",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/bacardi/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d280e8653657fc0be_29.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/bacardi/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d840facfa3b0123e2cecfc_1939-fordCustom-003.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/beast-games/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d9cdda13ce5706e23_26.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/best-buy/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92ca62639343d638884f1_eventCubes-002.png",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/best-buy/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92ca5b33eb285ae060eee_eventCubes-004.png",
+   "publishedOn": []
+  },
+  {
+   "asset": "assets/work/big-wave/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d96fe582ac73bea72b720c_design-004.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/biogaia/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa878e208fbfc4d34e416_unnamed.png",
+   "publishedOn": [
+    "home",
+    "retail"
+   ]
+  },
+  {
+   "asset": "assets/work/bud-light/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d48e0f624a3bfe545_38.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/bud-light/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/632b1914c9b8b6f8d5b5fa8e_budlight.jpg",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/work/bud-light/03.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92d77b58cc6151344e923_boxBikes-003.jpeg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/budweiser/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d94bcf0038c396406f9707_printProduction-015.JPG",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/budweiser/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cd188829f776d21a200963_ig6.png",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/work/budweiser/03.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cd1886ed7115eee4b353eb_ig3.png",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/work/corona/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60cd18860e41a33d33afa59e_ig2.png",
+   "publishedOn": [
+    "our-team"
+   ]
+  },
+  {
+   "asset": "assets/work/corona/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60d3b2ed972658aadadf9aa6_design-corona.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/corona/03.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d852902722042007b3379d_1970-citroen-005.jpeg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/cottage-springs/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d35d1e3cc227bf7c1_15.png",
+   "publishedOn": [
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/cottage-springs/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/684ae4361e5ca8a31e5a5622_IMG_0269.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/everie/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa8781106a14433f737f8_unnamed-2.png",
+   "publishedOn": [
+    "home",
+    "retail"
+   ]
+  },
+  {
+   "asset": "assets/work/gay-lea/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d945ad953a9f0e98411756_xmproduction-382.JPG",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/gay-lea/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d96fe531f6af3607598172_design-006.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/gay-lea/03.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d852917d97d0169d306ab0_1970-citroen-001.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/gay-lea/04.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa87874c594b792a9691f_unnamed-3.png",
+   "publishedOn": [
+    "home",
+    "retail"
+   ]
+  },
+  {
+   "asset": "assets/work/high-park/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/60ca6292aec4681fbe88a9e4_highpark1.jpg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/kfc-festive-fizz/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa804a1aa79af720cabac_20.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/kolab-project/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa878b10df07bfcb5c4f6_unnamed-5.png",
+   "publishedOn": [
+    "home",
+    "retail"
+   ]
+  },
+  {
+   "asset": "assets/work/kraft-heinz/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67eb0531aaa6c78cf77_21.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/land-rover/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67dc1e15081f9495c7f_12.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/lindt/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67ec27828374c917e24_22.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/metro-moi/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa803526d8a04684d69cc_10.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/michelob-ultra-fifa-world-cup-26/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67c64edd3a7680b469c_unnamed.jpg",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/minute-maid/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/697271e84ba4ee4f533a7043_PHOTO-2025-08-14-20-19-56.jpg",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/nimbooz/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa804c6730f49d5c181f9_24.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/nutrl/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69cad445bfaa4f7e3314d2d0_1ee01087-5b1b-4f8a-a197-18af7ed8e358 (2).JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/partner-kickoff-2026/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69cd6f253e69503b5ecab290_2a9540c6-3fb8-4ba2-af47-2a5d3029ba07.JPG",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/pirelli/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d92bdedf80d8f8bf357058_22ftEventTrailer-003.png",
+   "publishedOn": [
+    "design",
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/rbc-training-ground/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d1b6d448114ca044e_11.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/recovery-studio/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa804a15a27c2d2ee275e_13.png",
+   "publishedOn": [
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/rogers/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67dbbc152129d161b93_9.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/samsung/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69727bc1c851f6c08903df80_IMG_6381.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/sephora/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa6e2b628e49bca83a803_8.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/sephora/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67df42d32703ca19114_7.png",
+   "publishedOn": [
+    "home",
+    "vehicles",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/shein/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d219cddb910f1c8b0_6.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/siriusxm/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa80454cdd0268b7959d2_4.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/skip/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa804b628e49bca83ebc8_5.png",
+   "publishedOn": [
+    "home",
+    "print-production"
+   ]
+  },
+  {
+   "asset": "assets/work/skip/02.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/697254004b592be5fa8a1ced_IMG_6968.JPG",
+   "publishedOn": [
+    "vehicles"
+   ]
+  },
+  {
+   "asset": "assets/work/taco-bell/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa87854cdd0268b796ee2_2.png",
+   "publishedOn": [
+    "home",
+    "retail"
+   ]
+  },
+  {
+   "asset": "assets/work/timber-sun-stage/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67d497066aea9f51f76_14.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/toronto-blue-jays/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67e04922cebbfd83aa1_28.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/vodka-soda-displays/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa878704554d3672dcb4b_48.png",
+   "publishedOn": [
+    "home",
+    "retail"
+   ]
+  },
+  {
+   "asset": "assets/work/volvo/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69caa67db5dd4814c60bfb11_3.png",
+   "publishedOn": [
+    "home",
+    "xm-production"
+   ]
+  },
+  {
+   "asset": "assets/work/wildlife-cannabis/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/63d94e71235defd02a9995d5_retail-141.jpeg",
+   "publishedOn": [
+    "design"
+   ]
+  },
+  {
+   "asset": "assets/work/xbox-game-pass/01.jpg",
+   "original": "https://cdn.prod.website-files.com/60c3dcf45fc4e114da289452/69e8d0a77ab4ad4dcecab68d_1.png",
+   "publishedOn": [
+    "home"
+   ]
+  }
+ ]
+}

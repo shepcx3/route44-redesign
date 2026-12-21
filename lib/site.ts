@@ -1,8 +1,19 @@
 /**
  * Site-level configuration. URLs are absolute so canonical tags, Open Graph
  * and JSON-LD resolve correctly on every deployment.
+ *
+ * Production sets NEXT_PUBLIC_SITE_URL=https://route44.ca. A Vercel preview
+ * without it uses its own deployment URL, so share images and links resolve on
+ * the preview itself (previews are never indexed; see next.config.ts).
  */
-const rawUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://route44.ca'
+function resolveSiteUrl(): string {
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL
+  if (explicit) return explicit
+  if (process.env.VERCEL_ENV === 'preview' && process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`
+  return 'https://route44.ca'
+}
+
+const rawUrl = resolveSiteUrl()
 
 export const site = {
   name: 'Route44',
