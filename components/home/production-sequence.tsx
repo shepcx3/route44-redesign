@@ -73,7 +73,7 @@ export function ProductionSequence() {
                 </figure>
 
                 <div className="r44-seq-copy mt-6 grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-5">
-                  <span aria-hidden="true" className="r44-seq-number display tabular text-paper/20">
+                  <span aria-hidden="true" className="r44-seq-number display tabular text-paper/40">
                     {stage.number}
                   </span>
                   <div>

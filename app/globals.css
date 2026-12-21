@@ -22,7 +22,8 @@
   --color-paper-3: #dcd9d1;
   --color-ink-muted: #5e5d59;
   --color-signal: #ff4d00; /* industrial orange — large type, UI graphics, fills */
-  --color-signal-deep: #c43c00; /* orange for small text on paper (AA) */
+  --color-signal-ink: #e64500; /* orange for large type on paper / paper-2 (≥ 3:1) */
+  --color-signal-deep: #b33700; /* orange for small text on paper / paper-2 (AA, ≥ 4.5:1) */
 
   /* Type families (wired to next/font variables in app/layout.tsx) */
   --font-display: var(--font-barlow-condensed), 'Arial Narrow', 'Helvetica Neue Condensed', sans-serif;
@@ -974,7 +975,7 @@ html:not(.js) .r44-intro {
       view-timeline-axis: block;
     }
     .r44-word {
-      color: rgb(11 11 11 / 0.18);
+      color: rgb(11 11 11 / 0.5); /* 3.6:1 on paper: readable even mid-scroll */
       animation: r44-word linear both;
       animation-timeline: --r44-quote;
       animation-range: cover calc(18% + var(--w) * 34%) cover calc(24% + var(--w) * 34%);
@@ -985,6 +986,12 @@ html:not(.js) .r44-intro {
   to {
     color: var(--color-carbon);
   }
+}
+
+/* Signal orange is 3.0:1 on paper. On light sections, orange type prints in
+   the ink variant (3.6:1, large type); small orange text uses text-signal-deep. */
+[data-theme='light'] .text-signal:not([class*='text-signal-deep']) {
+  color: var(--color-signal-ink);
 }
 
 /* ───────────────────────────────────────────────────────────────

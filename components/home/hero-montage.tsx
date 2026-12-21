@@ -93,7 +93,8 @@ export function HeroMontage({ slides }: { slides: readonly HeroSlide[] }) {
                 priority={index === 0}
                 fetchPriority={index === 0 ? 'high' : 'low'}
                 sizes="(min-width: 1024px) 58vw, 100vw"
-                quality={80}
+                // Same width and quality as the first featured card: one download on phones.
+                quality={70}
                 className="r44-slide-image object-cover"
                 style={slide.media.position ? { objectPosition: slide.media.position } : undefined}
               />

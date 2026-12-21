@@ -15,8 +15,9 @@ labels and oversized condensed type. Orange is a signal, not a wallpaper.
 | `steel` | #A3A3A3 | Secondary text on dark (7.9:1 on carbon) |
 | `paper` / `paper-2` / `paper-3` | #F4F3EF / #E9E7E1 / #DCD9D1 | Light surfaces |
 | `ink-muted` | #5E5D59 | Secondary text on paper (5.9:1) |
-| `signal` | #FF4D00 | Orange: large type, fills, UI graphics. On paper only ≥ 24px text (3:1) |
-| `signal-deep` | #C43C00 | Orange for small text on paper (4.7:1) |
+| `signal` | #FF4D00 | Orange: type on dark surfaces (5.9:1), fills, UI graphics. Only 3.0:1 on paper: never for text there |
+| `signal-ink` | #E64500 | Orange type ≥ 24px on light surfaces (3.6:1 paper, 3.3:1 paper-2). `.text-signal` inside `data-theme="light"` switches to it automatically |
+| `signal-deep` | #B33700 | Orange for small text on light surfaces (5.5:1 paper, 4.9:1 paper-2): use `in-data-[theme=light]:text-signal-deep` |
 
 Primary buttons are **orange with carbon text** (5.9:1). Never paper text on orange.
 
