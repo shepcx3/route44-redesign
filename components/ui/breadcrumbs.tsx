@@ -35,7 +35,7 @@ export function Breadcrumbs({ items, className }: { items: readonly Crumb[]; cla
                 ) : (
                   <Link
                     href={item.path}
-                    className="inline-flex min-h-8 items-center underline-offset-4 transition-colors hover:text-paper hover:underline in-data-[theme=light]:hover:text-carbon"
+                    className="-mx-2 -my-1.5 inline-flex min-h-11 items-center px-2 underline-offset-4 transition-colors hover:text-paper hover:underline in-data-[theme=light]:hover:text-carbon"
                   >
                     {item.name}
                   </Link>

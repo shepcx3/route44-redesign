@@ -148,7 +148,7 @@ referenced. Add a redirect if the page was public.
 | `equipment` | Equipment block (only equipment Route44 actually has) |
 | `media` | Service photography (first image = hero and share image) |
 | `relatedProjects` | Project slugs shown as related work |
-| `faqs` | FAQ accordion and FAQ schema data. Only answers Route44 has published or approved |
+| `faqs` | FAQ accordion on the service page. Only answers Route44 has published or approved. (No FAQPage markup is emitted: Google shows FAQ rich results only for well-known government and health sites.) |
 | `seo.title`, `seo.description` | Search result title and description (keep the title ≤ 60 characters and the description 120–160) |
 
 To add a ninth service: add the slug to `ServiceSlug`, add the entry, add a
@@ -163,6 +163,11 @@ inquiry form should offer it, and run the checks above.
 `media` and `wrapTemplateUrl`. Never add prices, availability or quantities.
 The site deliberately sends every rental to an availability inquiry, with
 the form pre-filled with the asset name.
+
+Listing photos are cropped to 5:4. To move the crop, set `position` (CSS
+`object-position`, e.g. `'50% 70%'`) on the photo in `content/rentals.ts`.
+That overrides the default crops in `components/rentals/rental-utils.ts`
+(`CROP`). Photos wider than 1.6:1 are shown whole on a mat instead.
 
 ## Contact details, offices, figures
 
