@@ -3,10 +3,13 @@ import Link from 'next/link'
 import { ViewTransition, type CSSProperties } from 'react'
 
 import { RenderTag } from '@/components/ui/media-frame'
-import { projectCategoryLabel } from '@/components/work/labels'
+import { clientLabel, projectCategoryLabel } from '@/components/work/labels'
 import type { Project } from '@/content/types'
 import { cn } from '@/lib/cn'
 import { routes } from '@/lib/routes'
+
+/** The fields a card reads. Any `Project` fits; the archive passes a trimmed copy. */
+export type ProjectCardData = Pick<Project, 'slug' | 'client' | 'title' | 'categories' | 'media'>
 
 /**
  * Portfolio card. The cover image shares a view-transition name with the
@@ -21,8 +24,9 @@ export function ProjectCard({
   revealIndex = 0,
   priority = false,
   headingLevel = 'h3',
+  reveal = true,
 }: {
-  project: Project
+  project: ProjectCardData
   index?: number
   aspect?: string
   sizes: string
@@ -30,6 +34,8 @@ export function ProjectCard({
   revealIndex?: number
   priority?: boolean
   headingLevel?: 'h2' | 'h3'
+  /** Curtain reveal on scroll (default). Off where another animation already introduces the card. */
+  reveal?: boolean
 }) {
   const cover = project.media[0]
   if (!cover) return null
@@ -43,8 +49,8 @@ export function ProjectCard({
     >
       <div
         className={cn('relative overflow-hidden bg-graphite', aspect)}
-        data-reveal="image"
-        style={{ '--i': revealIndex } as CSSProperties}
+        data-reveal={reveal ? 'image' : undefined}
+        style={reveal ? ({ '--i': revealIndex } as CSSProperties) : undefined}
       >
         <ViewTransition name={`project-${project.slug}`} share="morph" default="none">
           <Image
@@ -52,7 +58,7 @@ export function ProjectCard({
             alt={cover.alt}
             fill
             sizes={sizes}
-            priority={priority}
+            preload={priority}
             className="object-cover transition-transform duration-[1400ms] ease-[var(--ease-out-expo)] group-hover:scale-[1.045]"
             style={cover.position ? { objectPosition: cover.position } : undefined}
           />
@@ -65,7 +71,7 @@ export function ProjectCard({
       </div>
       <div className="mt-4 flex items-start justify-between gap-4 border-t border-current/15 pt-3">
         <div className="min-w-0">
-          <p className="font-micro opacity-65">{project.client ?? 'Route44 build'}</p>
+          <p className="font-micro opacity-65">{clientLabel(project)}</p>
           <Heading className="mt-1.5 text-[clamp(1.5rem,2.2vw,2.25rem)] leading-[0.95]">{project.title}</Heading>
         </div>
         <p className="font-micro shrink-0 pt-0.5 text-right opacity-65">

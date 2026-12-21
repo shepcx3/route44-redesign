@@ -1,1 +1,105 @@
 /* work pages — area-specific CSS. Prefer Tailwind utilities in components; use this file only for what utilities cannot express. */
+
+/* ───────────────────────────────────────────────────────────────
+   ARCHIVE (/work)
+   ─────────────────────────────────────────────────────────────── */
+
+/* Sticky control strip: parks under the fixed header and follows it up
+   when the header hides on scroll down (the header carries
+   `data-hidden` while hidden). Without :has() it simply stays under
+   the header's slot. */
+.r44-archive-bar {
+  top: var(--header-h);
+  transition: top 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+html:has(body > header[data-hidden]) .r44-archive-bar {
+  top: 0;
+}
+
+/* Filter and layout changes (React <ViewTransition>, transition type
+   "work-archive"): cards that stay glide to their new slot, cards that
+   leave drop out fast, new ones rise in once the exits have cleared.
+   Reduced motion: globals.css switches every view transition off. */
+::view-transition-group(.r44-archive-move) {
+  animation-duration: 640ms;
+  animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+}
+::view-transition-old(.r44-archive-exit) {
+  animation: r44-archive-out 220ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+::view-transition-new(.r44-archive-enter) {
+  animation: r44-archive-in 620ms cubic-bezier(0.16, 1, 0.3, 1) 160ms both;
+}
+@keyframes r44-archive-out {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+@keyframes r44-archive-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 2.5rem, 0);
+  }
+}
+
+/* Discipline strip overflow cue: the arrow plate at the right edge is shown
+   only while the strip has more to scroll to (scroll-driven animation on the
+   strip's own inline scroll timeline). When everything fits the timeline is
+   inactive and the plate stays hidden; browsers without scroll timelines
+   never show it (the strip still scrolls by touch, trackpad and Tab). */
+.r44-filter-wrap {
+  timeline-scope: --r44-filters;
+}
+.r44-filter-strip {
+  scroll-timeline: --r44-filters inline;
+}
+.r44-filter-more {
+  visibility: hidden;
+}
+@supports (animation-timeline: scroll()) {
+  .r44-filter-more {
+    animation: r44-filter-more linear both;
+    animation-timeline: --r44-filters;
+  }
+}
+@keyframes r44-filter-more {
+  0%,
+  97% {
+    visibility: visible;
+  }
+  100% {
+    visibility: hidden;
+  }
+}
+
+/* ───────────────────────────────────────────────────────────────
+   CASE STUDY (/work/[slug])
+   ─────────────────────────────────────────────────────────────── */
+
+/* Figure lightbox (native <dialog>): fades in and out with allow-discrete;
+   the figure settles from a slight scale. Reduced motion: globals.css
+   shortens every transition to nothing. */
+.r44-lightbox {
+  opacity: 0;
+  transition:
+    opacity 0.35s var(--ease-out-quart),
+    display 0.35s allow-discrete,
+    overlay 0.35s allow-discrete;
+}
+.r44-lightbox[open] {
+  opacity: 1;
+}
+@starting-style {
+  .r44-lightbox[open] {
+    opacity: 0;
+  }
+}
+.r44-lightbox-figure {
+  transition: transform 0.8s var(--ease-out-expo);
+}
+@starting-style {
+  .r44-lightbox[open] .r44-lightbox-figure {
+    transform: scale(0.96);
+  }
+}
