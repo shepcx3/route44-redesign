@@ -2,7 +2,7 @@
  * Rental assets, as listed on route44.ca/vehicles ("Rental Assets").
  *
  * Names and groups follow Route44's list. Specifications appear only where
- * Route44 has published them (the 20′ shipping container page). There are no
+ * Route44 has published them (the 20' shipping container page). There are no
  * prices, availability or inventory counts here on purpose: availability is
  * confirmed by inquiry.
  *
@@ -83,16 +83,16 @@ export const rentals: readonly Rental[] = [
   },
   {
     slug: '20ft-shipping-container',
-    name: '20′ Shipping Container',
+    name: "20' Shipping Container",
     category: 'containers',
     specs: [
       { label: 'Model', value: '2020' },
-      { label: 'Size', value: '20′ container' },
+      { label: 'Size', value: "20' container" },
       { label: 'Exterior', value: 'Gloss black' },
       { label: 'Roof', value: 'Gloss black' },
       { label: 'Floor', value: 'Finished flooring' },
       { label: 'Power', value: 'Full electrical' },
-      { label: 'Access', value: 'Open end · Opens along the 20′ side' },
+      { label: 'Access', value: "Open end · Opens along the 20' side" },
     ],
     media: [
       {
@@ -103,7 +103,7 @@ export const rentals: readonly Rental[] = [
   },
   {
     slug: '20ft-container-viewing-deck',
-    name: '20′ Container w/ Viewing Deck',
+    name: "20' Container w/ Viewing Deck",
     category: 'containers',
     media: [
       {
@@ -141,7 +141,7 @@ export const rentals: readonly Rental[] = [
   },
   {
     slug: '22ft-event-trailer',
-    name: '22′ Event Trailer',
+    name: "22' Event Trailer",
     category: 'trailers',
     note: 'Shown as a concept render for Pirelli.',
     media: [
@@ -186,9 +186,9 @@ export const rentals: readonly Rental[] = [
       },
     ],
   },
-  { slug: '26ft-airstream', name: '26′ Airstream', category: 'trailers', media: [] },
-  { slug: '16ft-airstream', name: '16′ Airstream', category: 'trailers', media: [] },
-  { slug: '11ft-airstream', name: '11′ Airstream', category: 'trailers', media: [] },
+  { slug: '26ft-airstream', name: "26' Airstream", category: 'trailers', media: [] },
+  { slug: '16ft-airstream', name: "16' Airstream", category: 'trailers', media: [] },
+  { slug: '11ft-airstream', name: "11' Airstream", category: 'trailers', media: [] },
 
   /* Vehicles ----------------------------------------------------------------- */
   {

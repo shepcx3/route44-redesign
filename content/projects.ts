@@ -825,8 +825,8 @@ export const projects: readonly Project[] = [
   {
     slug: 'pirelli-event-trailer',
     client: 'Pirelli',
-    title: '22′ event trailer concept',
-    caption: 'A concept render of a Pirelli 22′ event trailer with merchandise displays.',
+    title: "22' event trailer concept",
+    caption: "A concept render of a Pirelli 22' event trailer with merchandise displays.",
     categories: ['vehicles', 'experiential'],
     media: [
       {

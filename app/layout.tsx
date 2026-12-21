@@ -7,8 +7,10 @@ import { SiteHeader } from '@/components/layout/site-header'
 import { Cursor } from '@/components/motion/cursor'
 import { RevealObserver } from '@/components/motion/reveal-observer'
 import { SmoothScroll } from '@/components/motion/smooth-scroll'
+import { JsonLd } from '@/components/seo/json-ld'
 import { company } from '@/content/company'
 import { fontVariables } from '@/lib/fonts'
+import { organizationSchema, schemaGraph, websiteSchema } from '@/lib/schema'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -52,6 +54,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <a href="#main" className="skip-link">
           Skip to content
         </a>
+        <JsonLd data={schemaGraph([organizationSchema(), websiteSchema()])} />
         <SiteHeader />
         <main id="main" tabIndex={-1} className="outline-none">
           {children}

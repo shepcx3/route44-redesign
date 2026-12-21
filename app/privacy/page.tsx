@@ -4,12 +4,14 @@ import { PageIntro } from '@/components/ui/page-intro'
 import { company } from '@/content/company'
 import { headquarters, formatAddress } from '@/content/locations'
 import { buildMetadata } from '@/lib/metadata'
+import { DEFAULT_OG_IMAGE } from '@/lib/og/default-image'
 import { routes } from '@/lib/routes'
 
 export const metadata = buildMetadata({
   title: 'Privacy',
   description: 'How the Route44 website handles the information you send through the project inquiry form.',
   path: routes.privacy,
+  image: DEFAULT_OG_IMAGE,
 })
 
 /** Update when the policy changes. */

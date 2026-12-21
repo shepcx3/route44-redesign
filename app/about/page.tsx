@@ -8,23 +8,28 @@ import { TeamRoster } from '@/components/about/team-roster'
 import { FinalCta } from '@/components/sections/final-cta'
 import { CropMarks } from '@/components/ui/crop-marks'
 import { MediaFrame } from '@/components/ui/media-frame'
+import { JsonLd } from '@/components/seo/json-ld'
 import { PageIntro } from '@/components/ui/page-intro'
 import { aboutHero, aboutIntro } from '@/content/about'
 import { company } from '@/content/company'
 import { buildMetadata } from '@/lib/metadata'
+import { DEFAULT_OG_IMAGE } from '@/lib/og/default-image'
 import { routes } from '@/lib/routes'
+import { localBusinessSchemas } from '@/lib/schema'
 
 export const metadata = buildMetadata({
   title: 'About Route44',
   description:
     'Route44 is a full service production house for agencies and brands: print, build and vehicle facilities in Bradford, Ontario, with Route44 West in North Vancouver and Route44 Florida in Pompano Beach.',
   path: routes.about,
+  image: DEFAULT_OG_IMAGE,
 })
 
 export default function AboutPage() {
   return (
     <ViewTransition enter="page-in" exit="page-out" default="none">
       <div>
+        <JsonLd data={localBusinessSchemas()} />
         <PageIntro
           breadcrumbs={[
             { name: 'Home', path: routes.home },
