@@ -11,8 +11,10 @@ const base =
   'group/btn relative isolate inline-flex min-h-14 items-center justify-between gap-5 overflow-hidden whitespace-nowrap px-5 font-display text-[1.0625rem] font-semibold tracking-[0.06em] uppercase transition-colors duration-300 sm:px-6'
 
 const variants: Record<Variant, string> = {
-  // Orange plate with carbon type (5.9:1). Hover fills with paper from below.
-  primary: 'bg-signal text-carbon before:bg-paper',
+  // Orange plate with carbon type (5.9:1). Hover fills with paper from below,
+  // or with carbon on light sections, where a paper fill would vanish.
+  primary:
+    'bg-signal text-carbon before:bg-paper in-data-[theme=light]:before:bg-carbon in-data-[theme=light]:hocus:text-paper',
   // Hairline outline on dark sections.
   outline: 'text-paper ring-1 ring-inset ring-paper/35 before:bg-paper hocus:text-carbon',
   // Hairline outline on light sections.

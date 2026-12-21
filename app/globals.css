@@ -109,6 +109,11 @@
     outline: 2px solid var(--color-signal);
     outline-offset: 3px;
   }
+  /* Signal is 3.0:1 on paper; the deeper orange keeps the ring clearly visible
+     (5.5:1 on paper, 3.2:1 on carbon panels nested in light sections). */
+  [data-theme='light'] :focus-visible {
+    outline-color: var(--color-signal-deep);
+  }
 
   img,
   video,
