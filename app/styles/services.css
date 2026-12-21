@@ -1,1 +1,27 @@
 /* services pages — area-specific CSS. Prefer Tailwind utilities in components; use this file only for what utilities cannot express. */
+
+/* ───────────────────────────────────────────────────────────────
+   FAQ DISCLOSURE (components/services/service-faqs.tsx)
+   Native <details>: the answer slides open where the browser can
+   animate to `height: auto` (::details-content + interpolate-size).
+   Elsewhere, and for reduced motion, it simply opens.
+   ─────────────────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: no-preference) {
+  .r44-faq {
+    interpolate-size: allow-keywords;
+  }
+  .r44-faq::details-content {
+    height: 0;
+    overflow: clip;
+    opacity: 0;
+    transition:
+      height 0.55s var(--ease-out-expo),
+      opacity 0.4s var(--ease-out-quart),
+      content-visibility 0.55s allow-discrete;
+  }
+  .r44-faq[open]::details-content {
+    height: auto;
+    opacity: 1;
+  }
+}

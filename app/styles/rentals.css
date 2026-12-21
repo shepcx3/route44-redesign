@@ -1,1 +1,82 @@
 /* rentals pages — area-specific CSS. Prefer Tailwind utilities in components; use this file only for what utilities cannot express. */
+
+/* ───────────────────────────────────────────────────────────────
+   CATALOGUE FILTER (/rentals, components/rentals/rentals-filter.tsx)
+   ─────────────────────────────────────────────────────────────── */
+
+/* Sticky filter bar: parks under the fixed header and follows it up when the
+   header hides on scroll down (it carries `data-hidden` while hidden). */
+.r44-rental-bar {
+  top: var(--header-h);
+  transition: top 0.5s var(--ease-out-expo);
+}
+html:has(body > header[data-hidden]) .r44-rental-bar {
+  top: 0;
+}
+
+/* The pressed category is a carbon plate. */
+.r44-filter-btn[aria-pressed='true'] {
+  background-color: var(--color-carbon);
+  color: var(--color-paper);
+}
+.r44-filter-btn[aria-pressed='true'] .r44-filter-count {
+  color: var(--color-signal);
+}
+
+/* Before hydration with ?category= in the URL: the boot script sets
+   <html data-rental-filter>, so the server's complete list is narrowed with
+   CSS until React renders the filtered list itself. An asset named in the
+   URL hash stays visible whatever the filter. */
+html[data-rental-filter='containers'] [data-rental-category]:not([data-rental-category='containers']):not(:has(:target)),
+html[data-rental-filter='trailers'] [data-rental-category]:not([data-rental-category='trailers']):not(:has(:target)),
+html[data-rental-filter='vehicles'] [data-rental-category]:not([data-rental-category='vehicles']):not(:has(:target)),
+html[data-rental-filter='additional'] [data-rental-category]:not([data-rental-category='additional']):not(:has(:target)) {
+  display: none;
+}
+html[data-rental-filter] .r44-filter-btn[aria-pressed='true'] {
+  background-color: transparent;
+  color: var(--color-carbon);
+}
+html[data-rental-filter] .r44-filter-btn[aria-pressed='true'] .r44-filter-count {
+  color: var(--color-ink-muted);
+}
+html[data-rental-filter='containers'] .r44-filter-btn[data-filter='containers'],
+html[data-rental-filter='trailers'] .r44-filter-btn[data-filter='trailers'],
+html[data-rental-filter='vehicles'] .r44-filter-btn[data-filter='vehicles'],
+html[data-rental-filter='additional'] .r44-filter-btn[data-filter='additional'] {
+  background-color: var(--color-carbon);
+  color: var(--color-paper);
+}
+html[data-rental-filter='containers'] .r44-filter-btn[data-filter='containers'] .r44-filter-count,
+html[data-rental-filter='trailers'] .r44-filter-btn[data-filter='trailers'] .r44-filter-count,
+html[data-rental-filter='vehicles'] .r44-filter-btn[data-filter='vehicles'] .r44-filter-count,
+html[data-rental-filter='additional'] .r44-filter-btn[data-filter='additional'] .r44-filter-count {
+  color: var(--color-signal);
+}
+
+/* Filter changes (React <ViewTransition>, transition type "rentals-filter"):
+   listings that stay glide to their new slot, listings that leave drop out
+   fast, new ones rise in once the exits have cleared. Same timing as the
+   work archive. Reduced motion: globals.css switches view transitions off. */
+::view-transition-group(.r44-rental-move) {
+  animation-duration: 640ms;
+  animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+}
+::view-transition-old(.r44-rental-exit) {
+  animation: r44-rental-out 220ms cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+::view-transition-new(.r44-rental-enter) {
+  animation: r44-rental-in 620ms cubic-bezier(0.16, 1, 0.3, 1) 160ms both;
+}
+@keyframes r44-rental-out {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+@keyframes r44-rental-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 2.5rem, 0);
+  }
+}
