@@ -64,13 +64,16 @@ request. You can require it under **Settings → Branches** on GitHub.
 
 What visitors see:
 
-| Situation | Result |
+| Situation | What the visitor sees |
 |-----------|--------|
-| Delivered | Success message, but only after Resend accepts the email |
-| `RESEND_API_KEY` missing | "Online sending is unavailable", with a pre-filled email link to the fallback address |
-| Resend error or timeout | Error message with the fallback email address. The form keeps everything the visitor typed |
-| Too many submissions | Rate-limit message with the waiting time |
-| Spam heuristics triggered | Neutral message with the fallback email address |
+| Delivered (Resend accepted the email) | "Inquiry sent." with a summary of what they sent |
+| `RESEND_API_KEY` or addresses missing (503) | "The form is unavailable right now", with an **Email info@route44.ca** button that opens a pre-filled draft |
+| Resend error or timeout (502/500), network failure | The same "unavailable" message and pre-filled email button |
+| Too many submissions (429) | "Please wait before sending again", with the waiting time |
+| Honeypot, timing or other spam checks; oversized or malformed request | "We couldn't send this inquiry", with the email fallback |
+| `CONTACT_DELIVERY_MODE=mock` (automated tests only) | "Test mode — this inquiry was validated but not sent." |
+
+In every failure case the form keeps everything the visitor typed.
 
 The form never shows success unless the email was actually sent.
 
