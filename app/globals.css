@@ -1058,10 +1058,6 @@ html:not(.js) .r44-intro {
     stroke: rgb(244 243 239 / 0.07);
   }
 }
-.r44-map-land {
-  /* Fill only: land cut by the frame is closed along the edge. */
-  fill: #1d1d1d;
-}
 .r44-map-border {
   fill: none;
   stroke: rgb(244 243 239 / 0.32);

@@ -24,7 +24,8 @@ async function settle(page: Page) {
 }
 
 test.describe('routes', () => {
-  test('every sitemap route renders with one h1, a title, a description and a canonical URL', async ({ page }) => {
+  test('every sitemap route renders with one h1, a title, a description and a canonical URL', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Device-independent crawl: runs once, in the desktop project.')
     test.setTimeout(240_000)
     const paths = await sitemapPaths(page)
     expect(paths.length).toBeGreaterThan(50)
@@ -41,7 +42,8 @@ test.describe('routes', () => {
     }
   })
 
-  test('titles and descriptions are unique across the site', async ({ page }) => {
+  test('titles and descriptions are unique across the site', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Device-independent crawl: runs once, in the desktop project.')
     test.setTimeout(240_000)
     const paths = await sitemapPaths(page)
     const titles = new Map<string, string>()
@@ -64,7 +66,8 @@ test.describe('routes', () => {
     await expect(page.getByRole('link', { name: /back to home/i })).toBeVisible()
   })
 
-  test('internal links resolve and in-page anchors exist', async ({ page }) => {
+  test('internal links resolve and in-page anchors exist', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Device-independent crawl: runs once, in the desktop project.')
     test.setTimeout(300_000)
     const paths = await sitemapPaths(page)
     const targets = new Set<string>()
@@ -97,7 +100,8 @@ test.describe('routes', () => {
 test.describe('responsive layout', () => {
   const widths = [320, 375, 390, 430, 768, 1024, 1440, 1920, 2560]
   for (const width of widths) {
-    test(`no horizontal overflow at ${width}px`, async ({ browser }) => {
+    test(`no horizontal overflow at ${width}px`, async ({ browser, isMobile }) => {
+      test.skip(isMobile, 'Sets its own viewport: runs once, in the desktop project.')
       test.setTimeout(120_000)
       const context = await browser.newContext({ viewport: { width, height: 900 } })
       const page = await context.newPage()

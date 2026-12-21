@@ -6,7 +6,10 @@
  *
  * Writes components/home/map/north-america.generated.ts: SVG path strings in a
  * 1600×1000 viewBox and the projected positions of Route44's three locations.
- * The output is committed. To change it, edit the constants below and re-run.
+ * The land fill (~30 KB) goes to public/map/north-america-land.svg instead: a
+ * static, cacheable file, so it isn't inlined twice (HTML + RSC payload) in
+ * every homepage response. The output is committed. To change it, edit the
+ * constants below and re-run.
  *
  * Pipeline
  *   1. Natural Earth 1:50m countries (world-atlas TopoJSON, public domain).
@@ -37,6 +40,9 @@ import { feature, merge, mesh } from 'topojson-client'
 const require = createRequire(import.meta.url)
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const OUT = fileURLToPath(new URL('../components/home/map/north-america.generated.ts', import.meta.url))
+const LAND_OUT = fileURLToPath(new URL('../public/map/north-america-land.svg', import.meta.url))
+/** Land tone on the dark map (between carbon #0b0b0b and graphite #1c1c1c). */
+const LAND_FILL = '#1d1d1d'
 
 const DATASET = 'countries-50m.json'
 const VIEWBOX = { width: 1600, height: 1000 }
@@ -478,11 +484,10 @@ const moduleSource = `${header}
 export const MAP_VIEWBOX = { width: ${width}, height: ${height} } as const
 
 /**
- * All land in the frame, merged into one path. Fill it, don't stroke it: land cut by the
- * frame is closed along the viewBox edges, so a stroke would also trace those edges.
+ * All land in the frame, merged into one filled path, as a static SVG in the same
+ * ${VIEWBOX.width}×${VIEWBOX.height} viewBox. Place it with <image width="${VIEWBOX.width}" height="${VIEWBOX.height}">.
  */
-export const MAP_LAND: string =
-  '${paths.MAP_LAND}'
+export const MAP_LAND_SRC = '/map/${'north-america-land.svg'}'
 
 /** Land borders Canada–US and US–Mexico (stroke only). */
 export const MAP_BORDERS: string =
@@ -504,6 +509,10 @@ ${markerLines.join('\n')}
 
 mkdirSync(dirname(OUT), { recursive: true })
 writeFileSync(OUT, moduleSource)
+// Land cut by the frame is closed along the viewBox edges: fill it, never stroke it.
+const landSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${VIEWBOX.width} ${VIEWBOX.height}"><path fill="${LAND_FILL}" d="${paths.MAP_LAND}"/></svg>\n`
+mkdirSync(dirname(LAND_OUT), { recursive: true })
+writeFileSync(LAND_OUT, landSvg)
 
 const size = Buffer.byteLength(moduleSource)
 const pad = (label) => label.padEnd(18)
@@ -513,4 +522,5 @@ console.log(`  ${pad('context land')}${contextCountries.join(', ')}`)
 for (const [key, { x, y }] of Object.entries(markers)) console.log(`  ${pad(`marker ${key}`)}${x}, ${y}`)
 console.log(`  ${pad(`HQ ↔ ${HIGHLIGHT_PARALLEL}°N`)}${hqOffset.toFixed(2)} units`)
 console.log(`wrote ${relative(ROOT, OUT)} (${formatKB(size)})`)
+console.log(`wrote ${relative(ROOT, LAND_OUT)} (${formatKB(Buffer.byteLength(landSvg))})`)
 if (size > 45 * 1024) console.warn('warning: output exceeds the 45 KB budget')

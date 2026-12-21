@@ -5,7 +5,7 @@ import { LocationsController } from '@/components/home/locations-controller'
 import {
   MAP_BORDERS,
   MAP_GRATICULE,
-  MAP_LAND,
+  MAP_LAND_SRC,
   MAP_MARKERS,
   MAP_PARALLEL_44,
   MAP_VIEWBOX,
@@ -69,7 +69,8 @@ export function Locations() {
                     British Columbia, and Route44 Florida in Pompano Beach, Florida.
                   </title>
                   <path d={MAP_GRATICULE} className="r44-map-graticule" />
-                  <path d={MAP_LAND} className="r44-map-land" />
+                  {/* Land is a static file: ~30 KB not inlined in every homepage response. */}
+                  <image href={MAP_LAND_SRC} x="0" y="0" width={W} height={H} preserveAspectRatio="none" />
                   <path d={MAP_BORDERS} className="r44-map-border" />
                   <path d={MAP_PARALLEL_44} className="r44-map-parallel" />
                   {ROUTES.map((d) => (
