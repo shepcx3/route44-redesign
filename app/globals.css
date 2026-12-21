@@ -431,6 +431,36 @@ html:not(.js) .r44-intro {
 }
 
 /* ───────────────────────────────────────────────────────────────
+   SCROLL PROGRESS — a 2px signal rule along the top edge of the
+   viewport, driven by the scroll position itself (no JavaScript).
+   Browsers without scroll-driven animations simply don't show it.
+   ─────────────────────────────────────────────────────────────── */
+
+.r44-scroll-progress {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  .r44-scroll-progress {
+    display: block;
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 101;
+    height: 2px;
+    background: var(--color-signal);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    pointer-events: none;
+    animation: r44-scroll-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+  @keyframes r44-scroll-progress {
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+/* ───────────────────────────────────────────────────────────────
    CONTEXTUAL CURSOR
    ─────────────────────────────────────────────────────────────── */
 

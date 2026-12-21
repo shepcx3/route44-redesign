@@ -60,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         </a>
         <JsonLd data={schemaGraph([organizationSchema(), websiteSchema()])} />
         <ShieldSymbol />
+        <div aria-hidden="true" className="r44-scroll-progress" />
         <SiteHeader />
         <main id="main" tabIndex={-1} className="outline-none">
           {children}
