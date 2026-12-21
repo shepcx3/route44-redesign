@@ -1,0 +1,71 @@
+name: Pages preview
+
+# Publishes a static preview of the site to GitHub Pages on every push to
+# main: https://<owner>.github.io/<repository>/
+#
+# Needs Settings → Pages → Build and deployment → Source: "GitHub Actions".
+#
+# The preview is plain files: there is no server, so the inquiry form says it
+# can't send from here and offers email instead, and the legacy-URL redirects
+# and security headers (next.config.ts) don't apply. Every page carries
+# <meta name="robots" content="noindex">, so the preview stays out of search
+# results. Production (Vercel, route44.ca) uses the normal server build.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push waits rather than cancelling one in progress.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build static preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: 1
+      NEXT_PUBLIC_STATIC_EXPORT: 1
+      NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Leave out the inquiry API (static hosting has no server)
+        run: rm -rf app/api
+
+      - name: Build
+        run: npm run build
+
+      - name: Serve files as they are (no Jekyll)
+        run: touch out/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

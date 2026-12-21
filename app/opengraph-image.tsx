@@ -13,6 +13,9 @@ import { CropMarks, MetaLine, OG_SIZE, RegistrationMark, Shield, displayStyle, m
  * Nested pages without their own opengraph-image must pass DEFAULT_OG_IMAGE
  * to buildMetadata, or Next drops this image for them (see lib/og/default-image.ts).
  */
+/** Built once at build time (also required for the static GitHub Pages export). */
+export const dynamic = 'force-static'
+
 export const alt = DEFAULT_OG_IMAGE.alt
 export const size = OG_SIZE
 export const contentType = 'image/png'

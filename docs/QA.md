@@ -1,10 +1,10 @@
 # QA record
 
 What was checked before handover, how it was checked, and what is still
-unverified. Every result below was measured on commit `19b7c91`, the last
-code change (later commits touch only docs and `.gitignore`), in
-December 2026. Environment: a Linux container, Node 22, a production
-build (`next build` + `next start`), and the Chromium that ships with
+unverified. Unless a section says otherwise, results were measured on commit
+`19b7c91` in December 2026; [After handover](#after-handover) covers what
+changed since. Environment: a Linux container, Node 22, a production build
+(`next build` + `next start`), and the Chromium that ships with
 Playwright 1.66.1.
 
 ## Summary
@@ -18,6 +18,45 @@ Playwright 1.66.1.
 | Accessibility sweep | axe-core on every URL, desktop and mobile | **0 violations** on all 64 URLs on both devices |
 | Lighthouse | 9 pages, mobile and desktop | Performance 97–100 on mobile and 100 on desktop. Accessibility, Best Practices and SEO 100 on all 18 runs |
 | Links | e2e crawl plus an external check | Every internal link and in-page anchor resolves. External links are listed below |
+
+## After handover
+
+Once the repository was on GitHub, its CI found two problems the local runs
+had not:
+
+- **Out-of-sync lockfile.** CI's `npm ci` refused the lockfile:
+  `@hookform/resolvers` declares an optional peer dependency on `ajv@8`, but
+  the lockfile only held eslint's `ajv@6`. `npm install` had tolerated that
+  mismatch; `npm ci` does not.
+  - **Fix:** the lockfile was regenerated, and only the `ajv` tree changed (`9df0f1f`).
+  - **Check:** a clean `npm ci`, lint, typecheck and build all passed.
+- **9 px overflow at 320 px on `/services`, on GitHub's runner only.**
+  - **Cause:** in the services process grid, "Transportation" was 151 px wide
+    in a 132 px column. Here it ended less than a pixel from the screen edge;
+    GitHub's runner draws the font slightly wider.
+  - **Wider problem:** blocking the font files showed the same kind of issue
+    across the site in the fallback font, which slow connections show before
+    the web fonts arrive. `/`, `/services`, the service pages, `/rentals` and
+    some case studies overflowed by 5–65 px at 320 px. At 768–860 px the
+    homepage service names also ran into the summary column beside them.
+  - **Fixes** (`e545319`):
+    - Headings use `overflow-wrap: break-word`.
+    - Service and stage names are sized to their column.
+    - Two text blocks may now shrink instead of being stretched by a long word.
+  - **Checks:**
+    - With the fonts blocked, every URL now fits at 320, 375, 390, 430, 768
+      and 1024 px.
+    - With real fonts, element positions on every page at 320, 390, 768 and
+      1440 px are unchanged, apart from those two fixes.
+  - **New test:** no overflow at 320 px with the font files blocked.
+
+The suite now has **158 passed, 36 skipped, 0 failed** (run locally after
+these changes). Since then, a static preview has been added for GitHub Pages
+(`.github/workflows/pages.yml`, see `DEPLOYMENT.md`). It was built and served
+locally under `/route44-redesign/`:
+- All 61 sitemap pages loaded with no failed requests and no console errors.
+- Navigation and filters kept the path.
+- The inquiry form said it can't send from the preview and made no request.
 
 ## End-to-end suite
 

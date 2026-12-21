@@ -4,6 +4,17 @@ import { legacyRedirects } from './config/redirects'
 const isDev = process.env.NODE_ENV !== 'production'
 
 /**
+ * Static export for the GitHub Pages preview: NEXT_PUBLIC_STATIC_EXPORT=1 and
+ * NEXT_PUBLIC_BASE_PATH=/<repository>, set only by .github/workflows/pages.yml.
+ * GitHub Pages serves plain files, so that build has no inquiry API (the
+ * workflow leaves app/api out), no custom headers or redirects and no image
+ * optimizer, and each page is written as <route>/index.html. Vercel and
+ * route44.ca use the normal server build.
+ */
+const staticExport = process.env.NEXT_PUBLIC_STATIC_EXPORT === '1'
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(/\/+$/, '')
+
+/**
  * Search indexing is OFF unless explicitly enabled for the production domain.
  * Previews, staging and local builds always send `X-Robots-Tag: noindex`.
  */
@@ -46,19 +57,25 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1280, 1440, 1920, 2560, 3840],
     imageSizes: [32, 64, 96, 128, 256, 384],
     minimumCacheTTL: 60 * 60 * 24 * 365,
+    unoptimized: staticExport,
   },
-  async headers() {
-    return [
-      { source: '/:path*', headers: securityHeaders },
-      {
-        source: '/fonts/:path*',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
-      },
-    ]
-  },
-  async redirects() {
-    return legacyRedirects.map((r) => ({ ...r, permanent: true }))
-  },
+  ...(basePath ? { basePath } : {}),
+  ...(staticExport
+    ? { output: 'export' as const, trailingSlash: true }
+    : {
+        async headers() {
+          return [
+            { source: '/:path*', headers: securityHeaders },
+            {
+              source: '/fonts/:path*',
+              headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+            },
+          ]
+        },
+        async redirects() {
+          return legacyRedirects.map((r) => ({ ...r, permanent: true }))
+        },
+      }),
 }
 
 export default nextConfig

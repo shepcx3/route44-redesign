@@ -14,6 +14,7 @@ import { CropMarks } from '@/components/ui/crop-marks'
 import { RevealLines } from '@/components/ui/reveal-lines'
 import { SectionLabel } from '@/components/ui/section-label'
 import { formatCoordinates, locations } from '@/content/locations'
+import { publicPath } from '@/lib/base-path'
 
 const { width: W, height: H } = MAP_VIEWBOX
 const hq = MAP_MARKERS.toronto
@@ -70,7 +71,7 @@ export function Locations() {
                   </title>
                   <path d={MAP_GRATICULE} className="r44-map-graticule" />
                   {/* Land is a static file: ~30 KB not inlined in every homepage response. */}
-                  <image href={MAP_LAND_SRC} x="0" y="0" width={W} height={H} preserveAspectRatio="none" />
+                  <image href={publicPath(MAP_LAND_SRC)} x="0" y="0" width={W} height={H} preserveAspectRatio="none" />
                   <path d={MAP_BORDERS} className="r44-map-border" />
                   <path d={MAP_PARALLEL_44} className="r44-map-parallel" />
                   {ROUTES.map((d) => (

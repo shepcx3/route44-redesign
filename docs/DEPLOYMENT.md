@@ -125,6 +125,41 @@ visitors notice.
 down in step 1. With a 300 s TTL, most visitors are back on the old site
 within minutes.
 
+## GitHub Pages preview
+
+`.github/workflows/pages.yml` publishes a static copy of the site to
+`https://<owner>.github.io/<repository>/` on every push to `main`, so the
+design can be reviewed without a server. It needs one setting: in the
+repository's **Settings → Pages → Build and deployment → Source**, choose
+**GitHub Actions**. (With "Deploy from a branch", GitHub only renders the
+README.)
+
+The preview is a static export (`NEXT_PUBLIC_STATIC_EXPORT=1`,
+`NEXT_PUBLIC_BASE_PATH=/<repository>`), so it differs from production:
+
+- **No server.** The workflow leaves `app/api` out. The inquiry form says it
+  can't send from the preview and offers a pre-filled email instead.
+- **No headers or redirects.** The security headers and the legacy-URL
+  redirects in `next.config.ts` only apply to a server build.
+- **Images as they are.** GitHub Pages has no image optimizer, so photos are
+  served at their stored size. Pages load heavier than in production; don't
+  judge performance from the preview.
+- **Out of search.** Every page carries `<meta name="robots" content="noindex">`.
+  Canonical links point at route44.ca.
+
+Anything visible on the preview is public, including the photography still
+awaiting approval in `docs/APPROVALS.md`. To take it down, choose **None**
+as the Pages source or delete the workflow.
+
+To build the same thing locally, use a throwaway copy, because the export
+can't include `app/api` and the first step deletes it:
+
+```bash
+git worktree add ../r44-pages HEAD && cd ../r44-pages
+npm ci && rm -rf app/api
+NEXT_PUBLIC_STATIC_EXPORT=1 NEXT_PUBLIC_BASE_PATH=/route44-redesign npm run build   # writes out/
+```
+
 ## 5. Other hosts
 
 Any Node.js 20.9+ host works:

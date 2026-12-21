@@ -4,6 +4,7 @@
  * of four outcomes. Success is reported only for an `ok: true` body on a 2xx
  * response; anything else is a failure with a fallback email address.
  */
+import { isStaticExport } from '@/lib/base-path'
 import type { InquiryRequestBody } from '@/lib/contact/schema'
 import { CONTACT_ENDPOINT, isContactApiResponse, type InquiryFieldErrors } from '@/lib/contact/types'
 
@@ -50,6 +51,14 @@ function failed(reason: FailureReason, message: string, fallbackEmail: string, r
 }
 
 export async function submitInquiry(body: InquiryRequestBody, fallbackEmail: string): Promise<SubmitOutcome> {
+  if (isStaticExport) {
+    // The GitHub Pages preview is plain files: there is no server to send through.
+    return failed(
+      'unavailable',
+      `This preview of the site can’t send inquiries. Please email your project details to ${fallbackEmail}.`,
+      fallbackEmail,
+    )
+  }
   let response: Response
   let data: unknown = null
   try {

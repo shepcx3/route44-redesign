@@ -20,6 +20,9 @@ type Entry = MetadataRoute.Sitemap[number]
  * Image entries (original files under /_next/static/media) help image search
  * associate the photography with the page that shows it.
  */
+/** Built once at build time (also required for the static GitHub Pages export). */
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const page = (
     path: string,

@@ -11,8 +11,9 @@ orange palette, condensed type drawn from highway signage, and details taken
 from production drawings, shipping labels, road markings and technical
 manuals.
 
-> **Status:** built and tested locally; not deployed. The checks run so far
-> (build, types, lint, 157 end-to-end tests, an axe sweep and Lighthouse
+> **Status:** built and tested; not deployed to production. A static preview
+> is published to GitHub Pages from `main` (see below). The checks run so far
+> (build, types, lint, the end-to-end suite, an axe sweep and Lighthouse
 > scores) are recorded in [`docs/QA.md`](docs/QA.md), with what is still
 > unverified. Before launch, see [`docs/APPROVALS.md`](docs/APPROVALS.md)
 > (business sign-offs) and [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
@@ -67,6 +68,9 @@ To try the whole flow without sending email, set
 
 GitHub Actions (`.github/workflows/ci.yml`) runs lint, typecheck, build and
 the end-to-end suite on every push to `main` and on every pull request.
+`.github/workflows/pages.yml` publishes a static preview to GitHub Pages on
+every push to `main` (it needs Settings → Pages → Source: GitHub Actions; see
+`docs/DEPLOYMENT.md`).
 
 To run the tests against a deployed preview instead:
 `PLAYWRIGHT_BASE_URL=https://… npm test` (the contact API tests then skip
