@@ -50,6 +50,15 @@ sections add `data-surface="signal"` (focus rings switch to carbon).
   `data-reveal="up" | "fade" | "lines" | "image" | "draw"`, stagger with `style={{ '--i': n }}`.
   `lines` expects `.line > span` children: use `<RevealLines lines={[...]} />`.
   `image` is a curtain reveal on an `overflow-hidden` frame whose first child is the image.
+- Above-the-fold intros (`PageIntro`, `ServiceHero`, `ProjectHero`) carry
+  `data-reveal-load` on their section: the same reveals then play as CSS
+  keyframes from first paint, without waiting for JavaScript, and
+  `RevealObserver` skips them. Use it for any new page-opening section: a
+  JavaScript-gated reveal there delays the largest contentful paint by about
+  a second on mobile.
+- Scroll progress is the 2px signal line along the top of the viewport
+  (`.r44-scroll-progress` in globals.css): a CSS scroll-driven animation with
+  no JavaScript, hidden in browsers without `animation-timeline`.
 - Everything respects `prefers-reduced-motion` (CSS gates on `no-preference`).
 - Lenis smooth scrolling runs only for fine pointers; never hijack scrolling.
 - Page transitions: wrap each page's content in

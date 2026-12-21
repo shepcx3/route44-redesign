@@ -11,9 +11,12 @@ orange palette, condensed type drawn from highway signage, and details taken
 from production drawings, shipping labels, road markings and technical
 manuals.
 
-> **Status:** built and tested locally. Not deployed. Before launch, see
-> [`docs/APPROVALS.md`](docs/APPROVALS.md) (business sign-offs) and
-> [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) (hosting, email, domain).
+> **Status:** built and tested locally; not deployed. The checks run so far
+> (build, types, lint, 157 end-to-end tests, an axe sweep and Lighthouse
+> scores) are recorded in [`docs/QA.md`](docs/QA.md), with what is still
+> unverified. Before launch, see [`docs/APPROVALS.md`](docs/APPROVALS.md)
+> (business sign-offs) and [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
+> (hosting, email, domain).
 
 ## Stack
 
@@ -61,6 +64,9 @@ To try the whole flow without sending email, set
 | `npm run check` | lint + typecheck + build + test |
 | `npm run assets:optimize` | Normalize source photos (see `docs/CONTENT.md`) |
 | `npm run map:generate` | Regenerate the North America map from Natural Earth data |
+
+GitHub Actions (`.github/workflows/ci.yml`) runs lint, typecheck, build and
+the end-to-end suite on every push to `main` and on every pull request.
 
 To run the tests against a deployed preview instead:
 `PLAYWRIGHT_BASE_URL=https://… npm test` (the contact API tests then skip
@@ -127,6 +133,7 @@ docs/                Design system, content editing, SEO, redirects, approvals, 
 | [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Vercel, environment variables, email DNS, connecting route44.ca |
 | [`docs/DESIGN-SYSTEM.md`](docs/DESIGN-SYSTEM.md) | Tokens, type, components, motion rules |
 | [`docs/SEO.md`](docs/SEO.md) | Metadata, structured data, share images, sitemap, keywords |
+| [`docs/QA.md`](docs/QA.md) | Test results, Lighthouse scores, review findings, what is unverified |
 | [`docs/REDIRECTS.md`](docs/REDIRECTS.md) | Legacy URL map |
 | [`.env.example`](.env.example) | Every environment variable, documented |
 
