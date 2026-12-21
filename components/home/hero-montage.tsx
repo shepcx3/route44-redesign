@@ -116,7 +116,7 @@ export function HeroMontage({ slides }: { slides: readonly HeroSlide[] }) {
                   type="button"
                   onClick={() => go(index)}
                   aria-current={index === active ? 'true' : undefined}
-                  className="group block w-full py-2.5"
+                  className="group block w-full py-3"
                 >
                   <span className="sr-only">
                     Show {slide.client ? `${slide.client} — ` : ''}
