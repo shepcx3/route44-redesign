@@ -19,8 +19,10 @@ export function FieldNotes() {
         <RailControls targetId="field-notes" label="Scroll photos" />
       </div>
 
+      {/* Focusable so keyboard users can scroll it with the arrow keys (it holds no links). */}
       <ul
         id="field-notes"
+        tabIndex={0}
         aria-label="Photos from the shop and the road"
         className="r44-rail no-scrollbar mt-[clamp(2.5rem,5vw,4rem)] flex snap-x snap-mandatory items-end gap-[var(--grid-gap)] overflow-x-auto overscroll-x-contain"
       >

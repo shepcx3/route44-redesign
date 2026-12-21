@@ -112,8 +112,10 @@ export function SiteHeader() {
         )}
       >
         <div className="shell flex h-[var(--header-h)] items-center justify-between gap-6">
-          <Link href="/" aria-label="Route44 — home" className="-m-2 p-2">
+          {/* Accessible name starts with the visible lockup text (WCAG 2.5.3, label in name). */}
+          <Link href="/" className="-m-2 p-2">
             <Route44Lockup />
+            <span className="sr-only"> — home</span>
           </Link>
 
           <nav aria-label="Primary" className="hidden lg:block">

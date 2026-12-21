@@ -62,7 +62,7 @@ export function TeamRoster() {
                         ) : (
                           <span
                             aria-hidden="true"
-                            className="display absolute inset-0 grid place-items-center text-[clamp(3rem,6vw,5rem)] text-carbon/15"
+                            className="display absolute inset-0 grid place-items-center text-[clamp(3rem,6vw,5rem)] text-carbon/50"
                           >
                             {initials(member.name)}
                           </span>
