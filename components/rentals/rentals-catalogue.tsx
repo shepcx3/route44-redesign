@@ -20,7 +20,7 @@ export function RentalsCatalogue({ index }: { index: string }) {
       label: category.label,
       header: (
         <div className="flex items-end justify-between gap-6 border-t border-carbon/25 pt-5">
-          <div>
+          <div className="min-w-0">
             <p className="font-micro tabular text-ink-muted">
               Category {pad(position + 1)} / {pad(RENTAL_CATEGORIES.length)}
             </p>

@@ -116,6 +116,25 @@ test.describe('responsive layout', () => {
       await context.close()
     })
   }
+
+  test('no horizontal overflow at 320px in the fallback font', async ({ browser, isMobile }) => {
+    test.skip(isMobile, 'Sets its own viewport: runs once, in the desktop project.')
+    test.setTimeout(120_000)
+    const context = await browser.newContext({ viewport: { width: 320, height: 900 } })
+    // Font files blocked: every page renders in its (much wider) fallback font,
+    // as it does on a slow connection before the web fonts arrive.
+    await context.route(/\.(woff2?|ttf|otf)(\?|$)/, (route) => route.abort())
+    const page = await context.newPage()
+    await settle(page)
+    for (const path of [...MAIN_ROUTES, '/work/shein-light-arches', '/services/print-production']) {
+      await page.goto(path, { waitUntil: 'load' })
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+      )
+      expect(overflow, `${path} at 320px, fallback font`).toBeLessThanOrEqual(0)
+    }
+    await context.close()
+  })
 })
 
 test.describe('navigation', () => {

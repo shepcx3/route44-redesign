@@ -75,7 +75,7 @@ export function ProcessCompact({
                 key={stage.number}
                 data-reveal="up"
                 style={{ '--i': position } as CSSProperties}
-                className="flex flex-col lg:pr-[var(--grid-gap)]"
+                className="@container flex flex-col lg:pr-[var(--grid-gap)]"
               >
                 {/* The road: a marker per stage, dashed between them, orange where this service runs. */}
                 <div aria-hidden="true" className="flex items-center gap-2">
@@ -120,7 +120,8 @@ export function ProcessCompact({
                   {stage.media.kind === 'render' ? <RenderTag /> : null}
                 </div>
 
-                <h3 className="mt-5 text-[clamp(1.5rem,2.1vw,2rem)] leading-[0.9]">
+                {/* Sized to the column so "Transportation" (6.34em) always fits. */}
+                <h3 className="mt-5 text-[length:min(clamp(1.5rem,2.1vw,2rem),calc(100cqi/6.65))] leading-[0.9]">
                   <span className="sr-only">Stage {stage.number}: </span>
                   {stage.name}
                 </h3>

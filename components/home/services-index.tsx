@@ -92,17 +92,20 @@ export function ServicesIndex({ items }: { items: readonly ServiceIndexItem[] })
               onPointerEnter={() => setActive(index)}
               onFocus={(event) => onFocusRow(index, event.currentTarget)}
               onBlur={() => setActive(null)}
-              className="group relative grid grid-cols-[2.75rem_1fr_auto] items-center gap-x-4 py-5 md:grid-cols-[4rem_minmax(0,1fr)_minmax(0,18rem)_3rem] md:gap-x-8 md:py-7 lg:py-8"
+              className="group relative grid grid-cols-[2.75rem_minmax(0,1fr)_auto] items-center gap-x-4 py-5 md:grid-cols-[4rem_minmax(0,1fr)_minmax(0,18rem)_3rem] md:gap-x-8 md:py-7 lg:py-8"
             >
               <span className="font-label tabular self-start pt-[0.6em] text-signal-deep md:pt-[1.1em]">{item.number}</span>
-              <span
-                className={cn(
-                  'display text-[clamp(2.1rem,6.4vw,6.75rem)] leading-[0.86] transition-[transform,color] duration-500 ease-[var(--ease-out-expo)]',
-                  'group-hover:translate-x-3 group-focus-visible:translate-x-3',
-                  active !== null && active !== index ? 'pointer-fine:text-carbon/30' : '',
-                )}
-              >
-                {item.name}
+              {/* Sized to its column: the longest word ("Experiential", 5.05em) always fits. */}
+              <span className="@container min-w-0">
+                <span
+                  className={cn(
+                    'display block text-[length:min(clamp(2.1rem,6.4vw,6.75rem),calc(100cqi/5.3))] leading-[0.86] transition-[transform,color] duration-500 ease-[var(--ease-out-expo)]',
+                    'group-hover:translate-x-3 group-focus-visible:translate-x-3',
+                    active !== null && active !== index ? 'pointer-fine:text-carbon/30' : '',
+                  )}
+                >
+                  {item.name}
+                </span>
               </span>
               <span className="hidden text-ink-muted md:block">{item.summary}</span>
               {/* Touch: inline thumbnail. Fine pointer: arrow. */}

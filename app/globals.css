@@ -122,6 +122,12 @@
     max-width: 100%;
   }
 
+  /* overflow-wrap: break-word (here and on .display): sizes are tuned to
+     Barlow Condensed. While a slow connection still shows the much wider
+     fallback font, or if the web font fails, a long word breaks instead of
+     pushing the page sideways. Once the web font is in, every word fits and
+     nothing breaks. (Not `anywhere`: that also shrinks min-content and
+     re-flows flex and grid rows that fit fine.) */
   h1,
   h2,
   h3,
@@ -131,6 +137,7 @@
     text-transform: uppercase;
     letter-spacing: -0.01em;
     text-wrap: balance;
+    overflow-wrap: break-word;
   }
 
   p {
@@ -201,6 +208,7 @@
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: -0.012em;
+  overflow-wrap: break-word;
 }
 
 @utility tabular {

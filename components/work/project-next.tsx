@@ -34,7 +34,7 @@ export function ProjectNext({ project, number, total }: { project: Project; numb
           href={routes.project(project.slug)}
           transitionTypes={['nav-forward']}
           data-cursor="Next"
-          className="group/next mt-[clamp(2rem,4vw,3.5rem)] grid items-end gap-x-[var(--grid-gap)] gap-y-8 lg:grid-cols-12"
+          className="group/next mt-[clamp(2rem,4vw,3.5rem)] grid grid-cols-1 items-end gap-x-[var(--grid-gap)] gap-y-8 lg:grid-cols-12"
         >
           <div className="lg:col-span-8">
             <p className="font-label text-ink-muted">
