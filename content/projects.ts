@@ -84,6 +84,8 @@ export const projects: readonly Project[] = [
       {
         src: beast01,
         alt: 'Black Beast Games display cube with a glass front showing stacked cash and the words USD $5,000,000, in a downtown plaza.',
+        // Keep the cube's lettering in frame when the square photo is cropped wide.
+        position: '50% 28%',
       },
     ],
     services: ['custom-fabrication', 'experiential-activations', 'installation-logistics'],
