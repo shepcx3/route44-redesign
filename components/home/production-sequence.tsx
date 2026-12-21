@@ -45,7 +45,7 @@ export function ProductionSequence() {
                 key={stage.number}
                 id={`stage-${stage.number}`}
                 data-seq-stage
-                className="r44-seq-stage"
+                className="r44-seq-stage [container-type:inline-size]"
                 style={{ '--stage': index } as CSSProperties}
               >
                 <div className="flex items-baseline justify-between gap-4 border-b border-paper/15 pb-3">
@@ -72,12 +72,15 @@ export function ProductionSequence() {
                   <figcaption className="font-micro mt-3 text-steel">{stage.caption}</figcaption>
                 </figure>
 
-                <div className="r44-seq-copy mt-6 grid grid-cols-[auto_1fr] items-start gap-x-5">
+                <div className="r44-seq-copy mt-6 grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-5">
                   <span aria-hidden="true" className="r44-seq-number display tabular text-paper/20">
                     {stage.number}
                   </span>
                   <div>
-                    <h3 className="display text-[clamp(2.4rem,4.4vw,4.5rem)] leading-[0.86]">{stage.name}</h3>
+                    {/* Capped by the stage width so the longest name ("Transportation", 6.3em) never overflows. */}
+                    <h3 className="display text-[length:min(clamp(2.4rem,4.4vw,4.5rem),calc((100cqi_-_clamp(3.75rem,9vw,6.5rem)_-_1.25rem)/6.5))] leading-[0.86]">
+                      {stage.name}
+                    </h3>
                     <p className="mt-3 text-lg font-medium text-paper">{stage.line}</p>
                     <p className="mt-2 max-w-[30rem] text-paper/70">{stage.detail}</p>
                   </div>

@@ -11,7 +11,9 @@ import { getLenis } from '@/components/motion/smooth-scroll'
  * translates its track. Everywhere else the server-rendered vertical layout
  * stays as it is.
  */
-const QUERY = '(min-width: 1024px) and (pointer: fine) and (prefers-reduced-motion: no-preference)'
+// Below 560px of height the stage copy no longer fits beside the rail: use the vertical layout.
+const QUERY =
+  '(min-width: 1024px) and (min-height: 560px) and (pointer: fine) and (prefers-reduced-motion: no-preference)'
 
 export function SequenceScroller({ children, ...rest }: ComponentPropsWithoutRef<'section'>) {
   const ref = useRef<HTMLElement>(null)

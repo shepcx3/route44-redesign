@@ -849,8 +849,11 @@ html:not(.js) .r44-intro {
   margin: 0;
 }
 .r44-seq[data-mode='horizontal'] .r44-seq-stage {
-  --seq-img-h: clamp(12rem, calc(100svh - 28.5rem), 34rem);
-  width: calc(var(--seq-img-h) * 1.5);
+  /* The copy below the image needs ~15rem and the track and rail ~15rem:
+     the image takes what is left of the viewport height. A minimum width keeps
+     the copy to two or three lines on short laptop screens. */
+  --seq-img-h: clamp(10rem, calc(100svh - 30rem), 34rem);
+  width: max(calc(var(--seq-img-h) * 1.5), 27rem);
   flex-shrink: 0;
   margin-top: 0;
 }
@@ -864,6 +867,17 @@ html:not(.js) .r44-intro {
 .r44-seq[data-mode='horizontal'] .r44-seq-rail {
   display: block;
   padding: 1.5rem var(--page-gutter) 2rem;
+}
+@media (max-height: 760px) {
+  .r44-seq[data-mode='horizontal'] .r44-seq-track {
+    padding-top: 4rem;
+  }
+  .r44-seq[data-mode='horizontal'] .r44-seq-copy {
+    margin-top: 1rem;
+  }
+  .r44-seq[data-mode='horizontal'] .r44-seq-rail {
+    padding-block: 1rem 1.5rem;
+  }
 }
 
 /* The rail reads like a road: dashed centre line, orange distance travelled. */

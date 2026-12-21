@@ -23,7 +23,7 @@ export function Stats() {
           <p className="font-label max-w-xs text-ink-muted md:text-right">Toronto · Vancouver · Fort Lauderdale</p>
         </div>
 
-        <dl className="mt-[clamp(3rem,7vw,6rem)] grid border-t border-carbon md:grid-cols-3">
+        <dl className="mt-[clamp(3rem,7vw,6rem)] grid border-t border-carbon [container-type:inline-size] md:grid-cols-3">
           {company.stats.map((stat, index) => (
             <div
               key={stat.label}
@@ -40,7 +40,8 @@ export function Stats() {
                   {stat.value}
                   {stat.suffix} {stat.label.toLowerCase()}
                 </span>
-                <span aria-hidden="true" className="display tabular flex items-start text-[clamp(6.5rem,17vw,15rem)] leading-[0.8]">
+                {/* "100+" is 1.95em wide: from md up, size every figure so it fits one column. */}
+                <span aria-hidden="true" className="display tabular flex items-start text-[clamp(6.5rem,17vw,15rem)] leading-[0.8] md:text-[length:min(15rem,calc((100cqi/3_-_4rem)/2.05))]">
                   <CountUp value={stat.value} />
                   {stat.suffix ? <span className="text-signal">{stat.suffix}</span> : null}
                 </span>

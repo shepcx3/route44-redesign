@@ -58,7 +58,8 @@ export default function NotFound() {
                 </li>
               ))}
             </ul>
-            <CropMarks className="text-paper/40" inset="-0.75rem" />
+            {/* The marks sit outside the sign: only where the page gutter has room for them. */}
+            <CropMarks className="hidden text-paper/40 sm:block" inset="-0.75rem" />
           </div>
         </nav>
       </div>
