@@ -101,6 +101,7 @@ export function SiteHeader() {
       <header
         ref={headerRef}
         data-header-theme={theme}
+        data-hidden={hidden && !menuOpen ? 'true' : undefined}
         onFocusCapture={onFocusCapture}
         style={{ viewTransitionName: 'site-header' }}
         className={cn(

@@ -149,6 +149,14 @@ These are shown as photos, but they may be composites or renders:
   rental). One image may be a composite.
 - **Big Rig** rental photo. Only a low-resolution copy exists, so it looks
   soft at large sizes. A better original is wanted.
+- **Corona beach-bar cover** (`corona-beach-bar`, figure 01). The only copy
+  is a 597px Instagram export with Instagram's "tagged people" icon baked into
+  the lower-left corner. The bottom 45px were cropped off to remove it. The
+  original file is wanted.
+- **Cover resolution in general.** Most portfolio images exist only as the
+  1500px copies published on route44.ca. Case-study heroes run full screen,
+  so they look soft on 1920px and wider displays. Higher-resolution originals
+  would fix that; nothing else needs to change.
 
 ## 10. Excluded images — replacement photos wanted
 

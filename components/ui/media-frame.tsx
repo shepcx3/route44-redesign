@@ -40,7 +40,8 @@ export function MediaFrame({
         alt={media.alt}
         fill
         sizes={sizes}
-        priority={priority}
+        preload={priority}
+        fetchPriority={priority ? 'high' : undefined}
         quality={quality}
         placeholder={priority ? 'empty' : 'blur'}
         className={cn('object-cover', imageClassName)}

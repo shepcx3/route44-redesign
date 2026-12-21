@@ -90,7 +90,7 @@ export function HeroMontage({ slides }: { slides: readonly HeroSlide[] }) {
                 src={slide.media.src}
                 alt={slide.media.alt}
                 fill
-                priority={index === 0}
+                preload={index === 0}
                 fetchPriority={index === 0 ? 'high' : 'low'}
                 sizes="(min-width: 1024px) 58vw, 100vw"
                 // Same width and quality as the first featured card: one download on phones.
